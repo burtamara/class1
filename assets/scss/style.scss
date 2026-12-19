@@ -1,5 +1,7 @@
 @import 'fonts';
-@import './reset';
+@import 'reset';
+@import 'mixin';
+@import 'colors';
 
 $main: #FF3D00;
 $second:#0085FF;
@@ -127,4 +129,29 @@ p {
     max-width: 1100px;
     padding: 0 10px;
 
+}
+
+img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+&.rectangle {
+    @include cover(calc(350 / (543/100))* 1%)
+}
+
+.card {
+    background: $white;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    &-content {
+        
+    }
+}
+
+section {
+    margin-bottom: 80px;
 }
