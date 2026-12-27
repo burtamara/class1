@@ -139,9 +139,16 @@ img {
     height: 100%;
 }
 
-&.rectangle {
-    @include cover(calc(350 / (543/100))* 1%)
+svg {
+    fill: $black;
+    transition: 0.4s;
+    &:hover {
+        transition: 0.4s;
+        fill: $main;
+    }
 }
+
+
 
 .card {
     background: $white;
@@ -155,3 +162,30 @@ img {
 section {
     margin-bottom: 80px;
 }
+
+
+a {
+    @include font(700);
+    font-size: 14px;
+    color: $black;
+    transition: 0.4s;
+
+    &:hover {
+        color: $main;
+        transition: 0.4s;
+    }
+}
+
+.page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+@import './sections/header';
+@import './sections/main';
+@import './sections/orders';
+@import './sections/category';
+@import './sections/footer';
